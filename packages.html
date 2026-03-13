@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ضبط العرض للأجهزة -->
+  <title>Loving Homes - الحزم</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header> <a href="index.html"><img src="img/Logo.png" alt="شعار الموقع" class="logo"></a> Loving Homes - فندق الكلاب في هونغ كونغ</header>
+
+  <!-- القائمة العلوية -->
+  <nav class="top-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <select id="language-select">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+    </select>
+  </nav>
+  <!-- زر القائمة للهاتف -->
+  <button class="mobile-menu-btn" onclick="toggleMobileMenu()" id="mobile-menu-btn">☰ القائمة</button>
+  <!-- قائمة الهاتف المنسدلة -->
+  <nav class="mobile-nav-menu" id="mobile-nav-menu">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليسرى -->
+  <nav class="side-nav left">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html" style="text-decoration: none;">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليمنى -->
+  <nav class="side-nav right">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html" style="text-decoration: none;">اتصل بنا</a>
+  </nav>
+
+  <!-- محتوى الصفحة -->
+  <main class="container">
+    <h1 id="packages-title"> الحزم المقدمة</h1>
+    <h3 id="packages-subtitle">اختر الحزمة الأنسب لكلبك وميزانيتك</h3>
+
+    <div class="package-card">
+      <h2 id="day-package-title"> حزمة اليوم</h2>
+      <h4 id="day-desc1">المشي مرتين يومياً</h4>
+      <h4 id="day-desc2">• منطقة لعب خارجية</h4>
+      <h4 id="day-desc3">• مسار الرشاقة</h4>
+      <h4 id="day-desc4">• حفر حفرة في الرمل</h4>
+      <!-- زر حجز حزمة اليوم -->
+      <a href="contact.html" style="text-decoration: none;">
+        <button id="day-book-btn" style="
+          background-color: #c9922a;
+          color: white;
+          border: none;
+          padding: 12px 30px;
+          border-radius: 8px;
+          font-size: 1rem;
+          font-weight: bold;
+          font-family: Arial, sans-serif;
+          cursor: pointer;
+          margin: 14px auto;
+          display: block;
+          transition: background-color 0.3s;
+        "
+        onmouseover="this.style.backgroundColor='#8b5e3c'"
+        onmouseout="this.style.backgroundColor='#c9922a'">
+           احجز حزمة اليوم
+        </button>
+      </a>
+    </div>
+
+    <hr style="border: 1px solid #f0e0cc; margin: 20px 0;">
+
+    <div class="package-card">
+      <h2 id="classic-package-title"> الحزمة الكلاسيكية</h2>
+      <h4 id="classic-desc1">المشي ثلاث مرات يوميا</h4>
+      <h4 id="classic-desc2">ممارسة ثلاث انشطة يوميا</h4>
+      <h4 id="classic-desc3">• حظيرة لعب داخلية</h4>
+      <h4 id="classic-desc4">• منطقة للاسترخاء</h4>
+      <h4 id="classic-desc5">• جلسة حلاقة وتنظيف</h4>
+      <!-- زر حجز الحزمة الكلاسيكية -->
+      <a href="contact.html" style="text-decoration: none;">
+        <button id="classic-book-btn" style="
+          background-color: #c9922a;
+          color: white;
+          border: none;
+          padding: 12px 30px;
+          border-radius: 8px;
+          font-size: 1rem;
+          font-weight: bold;
+          font-family: Arial, sans-serif;
+          cursor: pointer;
+          margin: 14px auto;
+          display: block;
+          transition: background-color 0.3s;
+        "
+        onmouseover="this.style.backgroundColor='#8b5e3c'"
+        onmouseout="this.style.backgroundColor='#c9922a'">
+           احجز الحزمة الكلاسيكية
+        </button>
+      </a>
+    </div>
+
+    <hr style="border: 1px solid #f0e0cc; margin: 20px 0;">
+
+    <div class="package-card premium">
+      <h2 id="premium-package-title"> الحزمة المميزة (الأكثر طلباً)</h2>
+      <h4 id="premium-desc1">المشي أربعة مرات يومياً</h4>
+      <h4 id="premium-desc2">ممارسة اربع نشاطات يوميا</h4>
+      <h4 id="premium-desc3">• مساحة عشب خاصة</h4>
+      <h4 id="premium-desc4">• تحديثات وصور يومية</h4>
+      <h4 id="premium-desc5">• مكافآت للكلاب المنضبطة</h4>
+      <h4 id="premium-desc6">• هدايا مفاجئة أسبوعية</h4>
+      <!-- زر حجز الحزمة المميزة -->
+      <a href="contact.html" style="text-decoration: none;">
+        <button id="premium-book-btn" style="
+          background-color: #8b5e3c;
+          color: white;
+          border: none;
+          padding: 12px 30px;
+          border-radius: 8px;
+          font-size: 1rem;
+          font-weight: bold;
+          font-family: Arial, sans-serif;
+          cursor: pointer;
+          margin: 14px auto;
+          display: block;
+          transition: background-color 0.3s;
+        "
+        onmouseover="this.style.backgroundColor='#5a3b1a'"
+        onmouseout="this.style.backgroundColor='#8b5e3c'">
+           احجز الحزمة المميزة
+        </button>
+      </a>
+    </div>
+
+    <hr style="border: 1px solid #f0e0cc; margin: 20px 0;">
+
+    <h2 id="comparison-title"> مقارنة الحزم:</h2>
+    <table>
+      <tr>
+        <th id="feature-th">الميزة</th>
+        <th id="day-th"> اليوم</th>
+        <th id="classic-th"> الكلاسيكية</th>
+        <th id="premium-th"> المميزة</th>
+      </tr>
+      <tr>
+        <td id="activity-td">عدد الأنشطة اليومية</td>
+        <td id="day-activity">مرتين</td>
+        <td id="classic-activity">ثلاث</td>
+        <td id="premium-activity">أربع</td>
+      </tr>
+      <tr>
+        <td>منطقة لعب خارجية</td>
+        <td><span class="yes">✔</span></td>
+        <td><span class="yes">✔</span></td>
+        <td><span class="yes">✔</span></td>
+      </tr>
+      <tr>
+        <td>حظيرة لعب داخلية</td>
+        <td><span class="no">✘</span></td>
+        <td><span class="yes">✔</span></td>
+        <td><span class="yes">✔</span></td>
+      </tr>
+      <tr>
+        <td>جلسة حلاقة وتنظيف</td>
+        <td><span class="no">✘</span></td>
+        <td><span class="yes">✔</span></td>
+        <td><span class="yes">✔</span></td>
+      </tr>
+      <tr>
+        <td>صور وتحديثات يومية</td>
+        <td><span class="no">✘</span></td>
+        <td><span class="no">✘</span></td>
+        <td><span class="yes">✔</span></td>
+      </tr>
+      <tr>
+        <td>مكافآت وهدايا</td>
+        <td><span class="no">✘</span></td>
+        <td><span class="no">✘</span></td>
+        <td><span class="yes">✔</span></td>
+      </tr>
+    </table>
+
+    <p style="margin-top: 20px; background-color: #fff3cd; padding: 12px; border-radius: 8px; border-right: 4px solid #c9922a;">
+       <strong>ملاحظة:</strong> تتوفر حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية.
+      يرجى <a href="contact.html" style="color: #8b5e3c;">التواصل معنا</a> لترتيب حزمة مخصصة.
+    </p>
+
+  </main>
+
+  <!-- القائمة السفلية -->
+  <nav class="bottom-nav">
+    <a href="https://web.facebook.com/">
+      <img src="img/icons8-facebook-48.png" alt="facebook" width="34px">
+    </a>
+    <a href="https://www.instagram.com/">
+      <img src="img/icons8-instagram-48.png" alt="instagram" width="34px">
+    </a>
+    <a href="https://twitter.com/">
+      <img src="img/icons8-twitter-48.png" alt="twitter" width="34px">
+    </a>
+    <button onclick="document.body.style.zoom='100%'">تكبير 100%</button>
+    <button onclick="document.body.style.zoom='150%'">تكبير 150%</button>
+    <button onclick="document.body.style.zoom='200%'">تكبير 200%</button>
+
+  </nav>
+
+  <footer> Loving Homes</footer>
+  <script>
+    const translations = {
+      ar: {
+        title: "Loving Homes - الحزم",
+        packagesTitle: "الحزم المقدمة",
+        packagesSubtitle: "اختر الحزمة الأنسب لكلبك وميزانيتك",
+        dayPackageTitle: "حزمة اليوم",
+        dayDesc1: "المشي مرتين يومياً",
+        dayDesc2: "• منطقة لعب خارجية",
+        dayDesc3: "• مسار الرشاقة",
+        dayDesc4: "• حفر حفرة في الرمل",
+        dayBookBtn: " احجز حزمة اليوم",
+        classicPackageTitle: "الحزمة الكلاسيكية",
+        classicDesc1: "المشي ثلاث مرات يوميا",
+        classicDesc2: "ممارسة ثلاث انشطة يوميا",
+        classicDesc3: "• حظيرة لعب داخلية",
+        classicDesc4: "• منطقة للاسترخاء",
+        classicDesc5: "• جلسة حلاقة وتنظيف",
+        classicBookBtn: " احجز الحزمة الكلاسيكية",
+        premiumPackageTitle: "الحزمة المميزة (الأكثر طلباً)",
+        premiumDesc1: "المشي أربعة مرات يومياً",
+        premiumDesc2: "ممارسة اربع نشاطات يوميا",
+        premiumDesc3: "• مساحة عشب خاصة",
+        premiumDesc4: "• تحديثات وصور يومية",
+        premiumDesc5: "• مكافآت للكلاب المنضبطة",
+        premiumDesc6: "• هدايا مفاجئة أسبوعية",
+        premiumBookBtn: " احجز الحزمة المميزة",
+        comparisonTitle: "مقارنة الحزم:",
+        featureTh: "الميزة",
+        dayTh: "اليوم",
+        classicTh: "الكلاسيكية",
+        premiumTh: "المميزة",
+        activityTd: "عدد الأنشطة اليومية",
+        dayActivity: "مرتين",
+        classicActivity: "ثلاث",
+        premiumActivity: "أربع"
+      },
+      en: {
+        title: "Loving Homes - Packages",
+        packagesTitle: "Packages Offered",
+        packagesSubtitle: "Choose the package that best suits your dog and budget",
+        dayPackageTitle: "Day Package",
+        dayDesc1: "Walking twice daily",
+        dayDesc2: "• Outdoor play area",
+        dayDesc3: "• Agility course",
+        dayDesc4: "• Digging in the sand",
+        dayBookBtn: " Book Day Package",
+        classicPackageTitle: "Classic Package",
+        classicDesc1: "Walking three times a day",
+        classicDesc2: "Practicing three activities daily",
+        classicDesc3: "• Indoor play pen",
+        classicDesc4: "• Relaxation area",
+        classicDesc5: "• Grooming and cleaning session",
+        classicBookBtn: " Book Classic Package",
+        premiumPackageTitle: "Premium Package (Most Requested)",
+        premiumDesc1: "Walking four times daily",
+        premiumDesc2: "Practicing four activities daily",
+        premiumDesc3: "• Private grass area",
+        premiumDesc4: "• Daily updates and photos",
+        premiumDesc5: "• Rewards for well-behaved dogs",
+        premiumDesc6: "• Weekly surprise gifts",
+        premiumBookBtn: " Book Premium Package",
+        comparisonTitle: "Package Comparison:",
+        featureTh: "Feature",
+        dayTh: "Day",
+        classicTh: "Classic",
+        premiumTh: "Premium",
+        activityTd: "Number of Daily Activities",
+        dayActivity: "Twice",
+        classicActivity: "Three",
+        premiumActivity: "Four"
+      },
+      zh: {
+        title: "爱心家园 - 套餐",
+        packagesTitle: "提供的套餐",
+        packagesSubtitle: "为您的狗狗和预算选择最合适的套餐",
+        dayPackageTitle: "日套餐",
+        dayDesc1: "每天散步两次",
+        dayDesc2: "• 户外游乐区",
+        dayDesc3: "• 敏捷课程",
+        dayDesc4: "• 在沙中挖洞",
+        dayBookBtn: " 预订日套餐",
+        classicPackageTitle: "经典套餐",
+        classicDesc1: "每天散步三次",
+        classicDesc2: "每天练习三种活动",
+        classicDesc3: "• 室内游乐围栏",
+        classicDesc4: "• 放松区",
+        classicDesc5: "• 美容和清洁会议",
+        classicBookBtn: " 预订经典套餐",
+        premiumPackageTitle: "高级套餐（最受欢迎）",
+        premiumDesc1: "每天散步四次",
+        premiumDesc2: "每天练习四种活动",
+        premiumDesc3: "• 私人草坪区",
+        premiumDesc4: "• 每日更新和照片",
+        premiumDesc5: "• 对守规矩的狗狗的奖励",
+        premiumDesc6: "• 每周惊喜礼物",
+        premiumBookBtn: " 预订高级套餐",
+        comparisonTitle: "套餐比较：",
+        featureTh: "功能",
+        dayTh: "日",
+        classicTh: "经典",
+        premiumTh: "高级",
+        activityTd: "每日活动数量",
+        dayActivity: "两次",
+        classicActivity: "三次",
+        premiumActivity: "四次"
+      }
+    };
+
+    const languageSelect = document.getElementById('language-select');
+    const savedLang = localStorage.getItem('selectedLang') || 'ar';
+    languageSelect.value = savedLang;
+    languageSelect.dispatchEvent(new Event('change'));
+    languageSelect.addEventListener('change', function() {
+      const lang = this.value;
+      localStorage.setItem('selectedLang', lang);
+      document.documentElement.lang = lang;
+      document.title = translations[lang].title;
+      if (lang === 'ar') {
+        document.documentElement.dir = 'rtl';
+      } else {
+        document.documentElement.dir = 'ltr';
+      }
+      // Update content
+      document.getElementById('packages-title').textContent = translations[lang].packagesTitle;
+      document.getElementById('packages-subtitle').textContent = translations[lang].packagesSubtitle;
+      document.getElementById('day-package-title').textContent = translations[lang].dayPackageTitle;
+      document.getElementById('day-desc1').textContent = translations[lang].dayDesc1;
+      document.getElementById('day-desc2').textContent = translations[lang].dayDesc2;
+      document.getElementById('day-desc3').textContent = translations[lang].dayDesc3;
+      document.getElementById('day-desc4').textContent = translations[lang].dayDesc4;
+      document.getElementById('day-book-btn').textContent = translations[lang].dayBookBtn;
+      document.getElementById('classic-package-title').textContent = translations[lang].classicPackageTitle;
+      document.getElementById('classic-desc1').textContent = translations[lang].classicDesc1;
+      document.getElementById('classic-desc2').textContent = translations[lang].classicDesc2;
+      document.getElementById('classic-desc3').textContent = translations[lang].classicDesc3;
+      document.getElementById('classic-desc4').textContent = translations[lang].classicDesc4;
+      document.getElementById('classic-desc5').textContent = translations[lang].classicDesc5;
+      document.getElementById('classic-book-btn').textContent = translations[lang].classicBookBtn;
+      document.getElementById('premium-package-title').textContent = translations[lang].premiumPackageTitle;
+      document.getElementById('premium-desc1').textContent = translations[lang].premiumDesc1;
+      document.getElementById('premium-desc2').textContent = translations[lang].premiumDesc2;
+      document.getElementById('premium-desc3').textContent = translations[lang].premiumDesc3;
+      document.getElementById('premium-desc4').textContent = translations[lang].premiumDesc4;
+      document.getElementById('premium-desc5').textContent = translations[lang].premiumDesc5;
+      document.getElementById('premium-desc6').textContent = translations[lang].premiumDesc6;
+      document.getElementById('premium-book-btn').textContent = translations[lang].premiumBookBtn;
+      document.getElementById('comparison-title').textContent = translations[lang].comparisonTitle;
+      document.getElementById('feature-th').textContent = translations[lang].featureTh;
+      document.getElementById('day-th').textContent = translations[lang].dayTh;
+      document.getElementById('classic-th').textContent = translations[lang].classicTh;
+      document.getElementById('premium-th').textContent = translations[lang].premiumTh;
+      document.getElementById('activity-td').textContent = translations[lang].activityTd;
+      document.getElementById('day-activity').textContent = translations[lang].dayActivity;
+      document.getElementById('classic-activity').textContent = translations[lang].classicActivity;
+      document.getElementById('premium-activity').textContent = translations[lang].premiumActivity;
+    });
+
+    // Modal لعرض الصور الكاملة
+    var modal = document.getElementById('image-modal');
+    var modalImg = document.getElementById("modal-img");
+    var span = document.getElementsByClassName("close")[0];
+
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('click', function(event) {
+        event.preventDefault();
+        modal.style.display = "block";
+        modalImg.src = this.src;
+      });
+    });
+
+    span.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    modal.onclick = function() {
+      modal.style.display = "none";
+    }
+  
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-nav-menu');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        btn.textContent = '☰ القائمة';
+      } else {
+        menu.classList.add('open');
+        btn.textContent = '✕ إغلاق';
+      }
+    }
+  </script>
+
+  <!-- Modal لعرض الصور -->
+  <div id="image-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+  </div>
+</body>
+</html>
+
+
+
+
+
+

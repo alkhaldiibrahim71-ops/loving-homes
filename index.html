@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ضبط العرض للأجهزة -->
+  <title>Loving Homes - الرئيسية</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header> <a href="index.html"><img src="img/Logo.png" alt="شعار الموقع" class="logo"></a> Loving Homes - فندق الكلاب في هونغ كونغ</header>
+
+  <!-- القائمة العلوية -->
+  <nav class="top-nav">
+    <a id="home-link" href="index.html">الرئيسية</a>
+    <a id="about-link" href="about.html">من نحن</a>
+    <a id="purpose-link" href="purpose.html">غرض الموقع</a>
+    <select id="language-select">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+    </select>
+  </nav>
+  <!-- زر القائمة للهاتف -->
+  <button class="mobile-menu-btn" onclick="toggleMobileMenu()" id="mobile-menu-btn">☰ القائمة</button>
+  <!-- قائمة الهاتف المنسدلة -->
+  <nav class="mobile-nav-menu" id="mobile-nav-menu">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليسرى -->
+  <nav class="side-nav left">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليمنى -->
+  <nav class="side-nav right">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- محتوى الصفحة -->
+  <main class="container">
+    <h1 id="welcome-title"> مرحباً بكم في لوفينغ هومز</h1>
+    <h3 id="care-msg">سنوفر لك افضل رعاية لكلبك اثناء وجوده لدينا في هونغكونغ</h3>
+    <h3 id="services-msg">في هذا الموقع سوف تتعرفون عن كامل خدماتنا</h3>
+    <h3 id="examples-msg">مثل صالة الاسترخاء والمنتجع وغرفة التدفئة والتبريد وغيرها من الخدمات</h3>
+    <h3 id="explore-msg">تصفحو واكتشفوا المزيد عن الموقع وخدماتنا وكيفية الحجز</h3>
+
+    <!-- فيديو تعريفي -->
+    <h3 id="video-title" style="text-align: center; margin: 20px 0;">شاهد فيديو تعريفي عن خدماتنا</h3>
+    <div style="text-align: center; margin: 20px 0;">
+      <video width="560" height="315" controls>
+        <source src="img/vedio.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+    </div>
+
+  <!-- القائمة السفلية -->
+  <nav class="bottom-nav">
+    <a href="https://web.facebook.com/">
+      <img src="img/icons8-facebook-48.png" alt="facebook" width="34px">
+    </a>
+    <a href="https://www.instagram.com/">
+      <img src="img/icons8-instagram-48.png" alt="instagram" width="34px">
+    </a>
+    <a href="https://twitter.com/">
+      <img src="img/icons8-twitter-48.png" alt="twitter" width="34px">
+    </a>
+    <button onclick="document.body.style.zoom='100%'">تكبير 100%</button>
+    <button onclick="document.body.style.zoom='150%'">تكبير 150%</button>
+    <button onclick="document.body.style.zoom='200%'">تكبير 200%</button>
+  </nav>
+
+  <footer> Loving Homes</footer>
+  <script>
+    const translations = {
+      ar: {
+        title: "Loving Homes - الرئيسية",
+        welcomeTitle: "مرحباً بكم في لوفينغ هومز",
+        careMsg: "سنوفر لك افضل رعاية لكلبك اثناء وجوده لدينا في هونغكونغ",
+        servicesMsg: "في هذا الموقع سوف تتعرفون عن كامل خدماتنا",
+        examplesMsg: "مثل صالة الاسترخاء والمنتجع وغرفة التدفئة والتبريد وغيرها من الخدمات",
+        exploreMsg: "تصفحو واكتشفوا المزيد عن الموقع وخدماتنا وكيفية الحجز",
+        navHome: "الرئيسية",
+        navAbout: "من نحن",
+        navPurpose: "غرض الموقع"
+      },
+      en: {
+        title: "Loving Homes - Home",
+        welcomeTitle: "Welcome to Loving Homes",
+        careMsg: "We will provide the best care for your dog while staying with us in Hong Kong",
+        servicesMsg: "On this website, you will learn about all our services",
+        examplesMsg: "Such as relaxation lounge and resort, heating and cooling rooms, and other services",
+        exploreMsg: "Browse and discover more about the site, our services, and how to book",
+        navHome: "Home",
+        navAbout: "About Us",
+        navPurpose: "Site Purpose"
+      },
+      zh: {
+        title: "爱心家园 - 首页",
+        welcomeTitle: "欢迎来到爱心家园",
+        careMsg: "您的狗在我们香港期间，我们将提供最好的照顾",
+        servicesMsg: "在这个网站上，您将了解我们所有的服务",
+        examplesMsg: "如放松休息室和度假村、加热和冷却室以及其他服务",
+        exploreMsg: "浏览并发现更多关于网站、我们的服务以及如何预订的信息",
+        navHome: "首页",
+        navAbout: "关于我们",
+        navPurpose: "网站目的"
+      }
+    };
+
+    const languageSelect = document.getElementById('language-select');
+    
+    // Load saved language
+    const savedLang = localStorage.getItem('selectedLang') || 'ar';
+    languageSelect.value = savedLang;
+    // Trigger change to set initial state
+    languageSelect.dispatchEvent(new Event('change'));
+    
+    languageSelect.addEventListener('change', function() {
+      const lang = this.value;
+      localStorage.setItem('selectedLang', lang);
+      document.documentElement.lang = lang;
+      document.title = translations[lang].title;
+      if (lang === 'ar') {
+        document.documentElement.dir = 'rtl';
+      } else {
+        document.documentElement.dir = 'ltr';
+      }
+      // Update content
+      document.getElementById('welcome-title').textContent = translations[lang].welcomeTitle;
+      document.getElementById('care-msg').textContent = translations[lang].careMsg;
+      document.getElementById('services-msg').textContent = translations[lang].servicesMsg;
+      document.getElementById('examples-msg').textContent = translations[lang].examplesMsg;
+      document.getElementById('explore-msg').textContent = translations[lang].exploreMsg;
+      // Update nav
+      document.getElementById('home-link').textContent = translations[lang].navHome;
+      document.getElementById('about-link').textContent = translations[lang].navAbout;
+      document.getElementById('purpose-link').textContent = translations[lang].navPurpose;
+    });
+
+    // Modal لعرض الصور الكاملة
+    var modal = document.getElementById('image-modal');
+    var modalImg = document.getElementById("modal-img");
+    var span = document.getElementsByClassName("close")[0];
+
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('click', function(event) {
+        event.preventDefault();
+        modal.style.display = "block";
+        modalImg.src = this.src;
+      });
+    });
+
+    span.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    modal.onclick = function() {
+      modal.style.display = "none";
+    }
+  
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-nav-menu');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        btn.textContent = '☰ القائمة';
+      } else {
+        menu.classList.add('open');
+        btn.textContent = '✕ إغلاق';
+      }
+    }
+  </script>
+
+  <!-- Modal لعرض الصور -->
+  <div id="image-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+  </div>
+</body>
+</html>
+
+
+
+
+
+

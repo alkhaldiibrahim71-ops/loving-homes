@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ضبط العرض للأجهزة -->
+  <title>Loving Homes - اتصل بنا</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header> <a href="index.html"><img src="img/Logo.png" alt="شعار الموقع" class="logo"></a> Loving Homes - فندق الكلاب في هونغ كونغ</header>
+
+  <!-- القائمة العلوية -->
+  <nav class="top-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <select id="language-select">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+    </select>
+  </nav>
+  <!-- زر القائمة للهاتف -->
+  <button class="mobile-menu-btn" onclick="toggleMobileMenu()" id="mobile-menu-btn">☰ القائمة</button>
+  <!-- قائمة الهاتف المنسدلة -->
+  <nav class="mobile-nav-menu" id="mobile-nav-menu">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليسرى -->
+  <nav class="side-nav left">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليمنى -->
+  <nav class="side-nav right">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- محتوى الصفحة -->
+  <main class="container">
+    <h2 id="contact-title"> يمكنكم من هنا إرسال آرائكم وطلبات الحجز</h2>
+
+    <!-- معلومات التواصل المباشر -->
+
+    <!-- نموذج التواصل -->
+    <form method="post">
+      <fieldset style="width: 60%; margin: 20px auto;">
+        <legend id="form-legend"> نموذج الحجز والتواصل</legend>
+
+        <label for="name">الاسم الكامل:</label><br>
+        <input type="text" id="name" placeholder="ادخل اسمك..." required name="name"><br><br>
+
+        <label for="phone">رقم الهاتف:</label><br>
+        <input type="text" id="phone" placeholder="+852 XXXX XXXX" required name="phone"><br><br>
+
+        <fieldset style="width: 90%; margin-bottom: 10px;">
+          <legend>نوع الرسالة</legend>
+          <input type="radio" id="book" name="type" value="حجز">
+          <label for="book">طلب حجز</label>
+          &nbsp;&nbsp;
+          <input type="radio" id="inquiry" name="type" value="استفسار">
+          <label for="inquiry">استفسار</label>
+          &nbsp;&nbsp;
+          <input type="radio" id="suggest" name="type" value="اقتراح">
+          <label for="suggest">اقتراح</label>
+          <br>
+          <input type="checkbox" id="urgent">
+          <label for="urgent">عاجل؟</label>
+        </fieldset>
+
+        <label for="pet">نوع الكلب:</label><br>
+        <select id="pet" name="pet" style="padding: 8px; border: 1px solid #c9922a; border-radius: 8px; width: 90%; margin-bottom: 10px;">
+          <option value="">اختر نوع الكلب</option>
+          <option>لابرادور</option>
+          <option>بودل</option>
+          <option>هاسكي</option>
+          <option>جولدن ريتريفر</option>
+          <option>نوع آخر</option>
+        </select><br><br>
+
+        <label for="package">الحزمة المطلوبة:</label><br>
+        <select id="package" name="package" style="padding: 8px; border: 1px solid #c9922a; border-radius: 8px; width: 90%; margin-bottom: 10px;">
+          <option value="">اختر الحزمة</option>
+          <option> اليوم</option>
+          <option> الكلاسيكية</option>
+          <option> المميزة</option>
+          <option>حزمة مخصصة</option>
+        </select><br><br>
+
+        <label for="email">الإيميل:</label><br>
+        <input type="email" id="email" placeholder="ادخل الإيميل للتواصل..." required name="email"><br><br>
+
+        <label for="comm">رسالتك أو ملاحظاتك:</label><br>
+        <textarea rows="4" cols="30" id="comm" placeholder="اكتب هنا..." required name="comment"></textarea><br><br>
+
+        <input type="submit" value="إرسال الطلب 🐾" style="width: 50%;">
+      </fieldset>
+    </form>
+
+  </main>
+
+  <!-- القائمة السفلية -->
+  <nav class="bottom-nav">
+    <a href="https://web.facebook.com/">
+      <img src="img/icons8-facebook-48.png" alt="facebook" width="34px">
+    </a>
+    <a href="https://www.instagram.com/">
+      <img src="img/icons8-instagram-48.png" alt="instagram" width="34px">
+    </a>
+    <a href="https://twitter.com/">
+      <img src="img/icons8-twitter-48.png" alt="twitter" width="34px">
+    </a>
+    <button onclick="document.body.style.zoom='100%'">تكبير 100%</button>
+    <button onclick="document.body.style.zoom='150%'">تكبير 150%</button>
+    <button onclick="document.body.style.zoom='200%'">تكبير 200%</button>
+
+  </nav>
+
+  <footer> Loving Homes</footer>
+  <script>
+    const translations = {
+      ar: {
+        title: "Loving Homes - اتصل بنا",
+        contactTitle: "يمكنكم من هنا إرسال آرائكم وطلبات الحجز",
+        formLegend: "نموذج الحجز والتواصل"
+      },
+      en: {
+        title: "Loving Homes - Contact Us",
+        contactTitle: "You can send your opinions and booking requests from here",
+        formLegend: "Booking and Contact Form"
+      },
+      zh: {
+        title: "爱心家园 - 联系我们",
+        contactTitle: "您可以从这里发送您的意见和预订请求",
+        formLegend: "预订和联系表格"
+      }
+    };
+
+    const languageSelect = document.getElementById('language-select');
+    languageSelect.addEventListener('change', function() {
+      const lang = this.value;
+      document.documentElement.lang = lang;
+      document.title = translations[lang].title;
+      if (lang === 'ar') {
+        document.documentElement.dir = 'rtl';
+      } else {
+        document.documentElement.dir = 'ltr';
+      }
+      // Update content
+      document.getElementById('contact-title').textContent = translations[lang].contactTitle;
+      document.getElementById('form-legend').textContent = translations[lang].formLegend;
+    });
+
+    // Modal لعرض الصور الكاملة
+    var modal = document.getElementById('image-modal');
+    var modalImg = document.getElementById("modal-img");
+    var span = document.getElementsByClassName("close")[0];
+
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('click', function(event) {
+        event.preventDefault();
+        modal.style.display = "block";
+        modalImg.src = this.src;
+      });
+    });
+
+    span.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    modal.onclick = function() {
+      modal.style.display = "none";
+    }
+  
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-nav-menu');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        btn.textContent = '☰ القائمة';
+      } else {
+        menu.classList.add('open');
+        btn.textContent = '✕ إغلاق';
+      }
+    }
+  </script>
+
+  <!-- Modal لعرض الصور -->
+  <div id="image-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+  </div>
+</body>
+</html>
+
+
+
+
+
+

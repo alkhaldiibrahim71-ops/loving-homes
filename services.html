@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- ضبط العرض للأجهزة -->
+  <title>Loving Homes - الخدمات</title>
+  
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header> <a href="index.html"><img src="img/Logo.png" alt="شعار الموقع" class="logo"></a> Loving Homes - فندق الكلاب في هونغ كونغ</header>
+
+  <!-- القائمة العلوية -->
+  <nav class="top-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <select id="language-select">
+      <option value="ar">العربية</option>
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+    </select>
+  </nav>
+  <!-- زر القائمة للهاتف -->
+  <button class="mobile-menu-btn" onclick="toggleMobileMenu()" id="mobile-menu-btn">☰ القائمة</button>
+  <!-- قائمة الهاتف المنسدلة -->
+  <nav class="mobile-nav-menu" id="mobile-nav-menu">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="purpose.html">غرض الموقع</a>
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليسرى -->
+  <nav class="side-nav left">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- القائمة الجانبية اليمنى -->
+  <nav class="side-nav right">
+    <a href="services.html">الخدمات</a>
+    <a href="packages.html">الحزم</a>
+    <a href="facilities.html">المرافق</a>
+    <a href="gallery.html">معرض الصور</a>
+    <a href="contact.html">اتصل بنا</a>
+  </nav>
+
+  <!-- محتوى الصفحة -->
+  <main class="container">
+    <h1 id="services-title"> خدماتنا</h1>
+    <h3 id="services-subtitle">مجموعة متكاملة من الخدمات لراحة وسعادة كلبك</h3>
+
+    <h2 id="lounge-title"> صالة الاسترخاء والمنتجع</h2>
+    <h4 id="lounge-desc1">بيئة هادئة ومريحة تشعر الكلاب فيها بالراحة تماما كما هي في المنزل</h4>
+    <h4 id="lounge-desc2">توفر غرفاً مصممة خصيصاً للكلاب مع فراش فاخر وإضاءة هادئة</h4>
+    <h4 id="lounge-desc3">الكلب يشعر وكأنه في بيته تماماً بعيدا عن التوتر</h4>
+
+    <h2 id="rooms-title"> غرف بتدفئة وتبريد </h2>
+    <h4 id="rooms-desc1">غرف مزودة بتبريد تحت الأرضية وتلفزيون لكل غرفة</h4>
+    <h4 id="rooms-desc2">تنظيم تلقائي لدرجات الحرارة في جميع الاوقات</h4>
+    <h4 id="rooms-desc3">مناسبة لجميع أنواع الكلاب </h4>
+
+    <h2 id="delivery-title"> خدمة التوصيل من هونغ كونغ إلى المكان الذي تريده</h2>
+    <h4 id="delivery-desc1">نصطحب كلبك من باب منزلك ونعيده إليك بأمان </h4>
+    <h4 id="delivery-desc2">سيارات مخصصة للحيوانات مع سائقين ماهرين</h4>
+    <h4 id="delivery-desc3">سنحافظ على سلامة كلبك من اي اذى </h4>
+
+    <h2 id="monitoring-title"> نظام المراقبة </h2>
+    <p id="monitoring-desc1">كاميرات مراقبة في جميع الغرف والممرات حيث انه بمعمل على مدار الوقت</p>
+    <p id="monitoring-desc2">يمكن لصاحب الفندق متابعة الكلاب عبر الهاتف في أي وقت</p>
+
+
+    <h2 id="safety-title"> معايير السلامة</h2>
+    <p id="safety1">• أبواب مزدوجة في جميع المداخل والمخارج</p>
+    <p id="safety2">• تنظيف وتعقيم يومي لجميع المرافق والغرف</p>
+    <p id="safety3">• طبيب بيطري موجود لأي حالة طوارئ</p>
+
+  </main>
+
+  <!-- القائمة السفلية -->
+  <nav class="bottom-nav">
+    <a href="https://web.facebook.com/">
+      <img src="img/icons8-facebook-48.png" alt="facebook" width="34px">
+    </a>
+    <a href="https://www.instagram.com/">
+      <img src="img/icons8-instagram-48.png" alt="instagram" width="34px">
+    </a>
+    <a href="https://twitter.com/">
+      <img src="img/icons8-twitter-48.png" alt="twitter" width="34px">
+    </a>
+    <button onclick="document.body.style.zoom='100%'">تكبير 100%</button>
+    <button onclick="document.body.style.zoom='150%'">تكبير 150%</button>
+    <button onclick="document.body.style.zoom='200%'">تكبير 200%</button>
+
+  </nav>
+
+  <footer> Loving Homes</footer>
+  <script>
+    const translations = {
+      ar: {
+        title: "Loving Homes - الخدمات",
+        servicesTitle: "خدماتنا",
+        servicesSubtitle: "مجموعة متكاملة من الخدمات لراحة وسعادة كلبك",
+        loungeTitle: "صالة الاسترخاء والمنتجع",
+        loungeDesc1: "بيئة هادئة ومريحة تشعر الكلاب فيها بالراحة تماما كما هي في المنزل",
+        loungeDesc2: "توفر غرفاً مصممة خصيصاً للكلاب مع فراش فاخر وإضاءة هادئة",
+        loungeDesc3: "الكلب يشعر وكأنه في بيته تماماً بعيدا عن التوتر",
+        roomsTitle: "غرف بتدفئة وتبريد",
+        roomsDesc1: "غرف مزودة بتبريد تحت الأرضية وتلفزيون لكل غرفة",
+        roomsDesc2: "تنظيم تلقائي لدرجات الحرارة في جميع الاوقات",
+        roomsDesc3: "مناسبة لجميع أنواع الكلاب",
+        deliveryTitle: "خدمة التوصيل من هونغ كونغ إلى المكان الذي تريده",
+        deliveryDesc1: "نصطحب كلبك من باب منزلك ونعيده إليك بأمان",
+        deliveryDesc2: "سيارات مخصصة للحيوانات مع سائقين ماهرين",
+        deliveryDesc3: "سنحافظ على سلامة كلبك من اي اذى",
+        monitoringTitle: "نظام المراقبة",
+        monitoringDesc1: "كاميرات مراقبة في جميع الغرف والممرات حيث انه بمعمل على مدار الوقت",
+        monitoringDesc2: "يمكن لصاحب الفندق متابعة الكلاب عبر الهاتف في أي وقت",
+        safetyTitle: "معايير السلامة",
+        safety1: "• أبواب مزدوجة في جميع المداخل والمخارج",
+        safety2: "• تنظيف وتعقيم يومي لجميع المرافق والغرف",
+        safety3: "• طبيب بيطري موجود لأي حالة طوارئ"
+      },
+      en: {
+        title: "Loving Homes - Services",
+        servicesTitle: "Our Services",
+        servicesSubtitle: "A comprehensive set of services for your dog's comfort and happiness",
+        loungeTitle: "Relaxation Lounge and Resort",
+        loungeDesc1: "A quiet and comfortable environment where dogs feel completely at home",
+        loungeDesc2: "Provides rooms specially designed for dogs with luxurious bedding and soft lighting",
+        loungeDesc3: "The dog feels like it's at home away from stress",
+        roomsTitle: "Heated and Cooled Rooms",
+        roomsDesc1: "Rooms equipped with underfloor cooling and TV for each room",
+        roomsDesc2: "Automatic temperature control at all times",
+        roomsDesc3: "Suitable for all types of dogs",
+        deliveryTitle: "Delivery Service from Hong Kong to the Place You Want",
+        deliveryDesc1: "We pick up your dog from your doorstep and return it to you safely",
+        deliveryDesc2: "Vehicles dedicated to animals with skilled drivers",
+        deliveryDesc3: "We will keep your dog safe from any harm",
+        monitoringTitle: "Monitoring System",
+        monitoringDesc1: "Surveillance cameras in all rooms and corridors operating around the clock",
+        monitoringDesc2: "The hotel owner can monitor the dogs via phone at any time",
+        safetyTitle: "Safety Standards",
+        safety1: "• Double doors at all entrances and exits",
+        safety2: "• Daily cleaning and disinfection of all facilities and rooms",
+        safety3: "• Veterinarian available for any emergency"
+      },
+      zh: {
+        title: "爱心家园 - 服务",
+        servicesTitle: "我们的服务",
+        servicesSubtitle: "为您的狗狗舒适和快乐提供全面的服务",
+        loungeTitle: "放松休息室和度假村",
+        loungeDesc1: "安静舒适的环境，让狗狗感觉完全像在家一样",
+        loungeDesc2: "提供专为狗狗设计的房间，配有豪华床铺和柔和照明",
+        loungeDesc3: "狗狗感觉像在家一样远离压力",
+        roomsTitle: "加热和冷却房间",
+        roomsDesc1: "房间配备地暖和每间房的电视",
+        roomsDesc2: "全天自动温度控制",
+        roomsDesc3: "适合所有类型的狗狗",
+        deliveryTitle: "从香港到您想要的地方的送货服务",
+        deliveryDesc1: "我们从您家门口接您的狗狗并安全送回",
+        deliveryDesc2: "专为动物设计的车辆，配备熟练司机",
+        deliveryDesc3: "我们将保护您的狗狗免受任何伤害",
+        monitoringTitle: "监控系统",
+        monitoringDesc1: "所有房间和走廊的监控摄像头，全天候运行",
+        monitoringDesc2: "酒店主人可以随时通过电话监控狗狗",
+        safetyTitle: "安全标准",
+        safety1: "• 所有入口和出口的双门",
+        safety2: "• 所有设施和房间的日常清洁和消毒",
+        safety3: "• 兽医随时处理任何紧急情况"
+      }
+    };
+
+    const languageSelect = document.getElementById('language-select');
+    languageSelect.addEventListener('change', function() {
+      const lang = this.value;
+      document.documentElement.lang = lang;
+      document.title = translations[lang].title;
+      if (lang === 'ar') {
+        document.documentElement.dir = 'rtl';
+      } else {
+        document.documentElement.dir = 'ltr';
+      }
+      // Update content
+      document.getElementById('services-title').textContent = translations[lang].servicesTitle;
+      document.getElementById('services-subtitle').textContent = translations[lang].servicesSubtitle;
+      document.getElementById('lounge-title').textContent = translations[lang].loungeTitle;
+      document.getElementById('lounge-desc1').textContent = translations[lang].loungeDesc1;
+      document.getElementById('lounge-desc2').textContent = translations[lang].loungeDesc2;
+      document.getElementById('lounge-desc3').textContent = translations[lang].loungeDesc3;
+      document.getElementById('rooms-title').textContent = translations[lang].roomsTitle;
+      document.getElementById('rooms-desc1').textContent = translations[lang].roomsDesc1;
+      document.getElementById('rooms-desc2').textContent = translations[lang].roomsDesc2;
+      document.getElementById('rooms-desc3').textContent = translations[lang].roomsDesc3;
+      document.getElementById('delivery-title').textContent = translations[lang].deliveryTitle;
+      document.getElementById('delivery-desc1').textContent = translations[lang].deliveryDesc1;
+      document.getElementById('delivery-desc2').textContent = translations[lang].deliveryDesc2;
+      document.getElementById('delivery-desc3').textContent = translations[lang].deliveryDesc3;
+      document.getElementById('monitoring-title').textContent = translations[lang].monitoringTitle;
+      document.getElementById('monitoring-desc1').textContent = translations[lang].monitoringDesc1;
+      document.getElementById('monitoring-desc2').textContent = translations[lang].monitoringDesc2;
+      document.getElementById('safety-title').textContent = translations[lang].safetyTitle;
+      document.getElementById('safety1').textContent = translations[lang].safety1;
+      document.getElementById('safety2').textContent = translations[lang].safety2;
+      document.getElementById('safety3').textContent = translations[lang].safety3;
+    });
+
+    // Modal لعرض الصور الكاملة
+    var modal = document.getElementById('image-modal');
+    var modalImg = document.getElementById("modal-img");
+    var span = document.getElementsByClassName("close")[0];
+
+    document.querySelectorAll('img').forEach(img => {
+      img.addEventListener('click', function(event) {
+        event.preventDefault();
+        modal.style.display = "block";
+        modalImg.src = this.src;
+      });
+    });
+
+    span.onclick = function() {
+      modal.style.display = "none";
+    }
+
+    modal.onclick = function() {
+      modal.style.display = "none";
+    }
+  
+    function toggleMobileMenu() {
+      var menu = document.getElementById('mobile-nav-menu');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (menu.classList.contains('open')) {
+        menu.classList.remove('open');
+        btn.textContent = '☰ القائمة';
+      } else {
+        menu.classList.add('open');
+        btn.textContent = '✕ إغلاق';
+      }
+    }
+  </script>
+
+  <!-- Modal لعرض الصور -->
+  <div id="image-modal" class="modal">
+    <span class="close">&times;</span>
+    <img class="modal-content" id="modal-img">
+  </div>
+</body>
+</html>
+
+
+
+
+
+
